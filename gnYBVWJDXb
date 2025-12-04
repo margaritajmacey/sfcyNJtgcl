@@ -1,0 +1,28 @@
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Shuffle the list
+random.shuffle(random_list)
+
+# Print the sorted list
+print(sorted(random_list))
+
+# Generate a random string
+random_string = ''.join(random.choice('abcdefghijklmnopqrstuvwxyz') for _ in range(10))
+
+# Print the random string
+print(random_string)
+
+# Generate a random float
+random_float = random.uniform(1.0, 10.0)
+
+# Print the random float
+print(random_float)
+
+# Generate a random boolean
+random_boolean = bool(random.getrandbits(1))
+
+# Print the random boolean
+print(random_boolean)
